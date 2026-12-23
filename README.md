@@ -58,7 +58,7 @@ O repositório contém versões alternativas e antigas que não fazem parte do f
 
 - `adp_matriz.m` e `adp_matriz_kassandra.m`;
 - `hidro_TABELA2_kassandra.m`;
-- `gambiara/`, com versões anteriores de `hidro`, `decomp` e `mps`;
+- `versoes_anteriores/`, com versões anteriores de `hidro`, `decomp` e `mps`;
 - `desktop.ini`, arquivos de metadados criados pelo Windows.
 
 Não há garantia de que essas variantes tenham a mesma configuração ou resultados dos scripts principais. Para reproduzir o manual, use os arquivos da raiz descritos acima.
