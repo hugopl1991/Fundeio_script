@@ -75,7 +75,7 @@ Os scripts usam `clear all`, `close all`, `clc`, `eval`, `load` e `save` com nom
 
 ## Manual completo convertido do DOCX
 
-O texto abaixo foi convertido do arquivo `MANUAL DOS SCRIPTS.docx` para Markdown.
+O texto abaixo foi convertido do arquivo [`doc/MANUAL DOS SCRIPTS.docx`](doc/MANUAL%20DOS%20SCRIPTS.docx) para Markdown.
 
 ### Manual dos scripts para gerar automaticamente as tabelas do Bergamo et al. (2002)
 
