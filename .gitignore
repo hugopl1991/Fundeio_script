@@ -1,0 +1,27 @@
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+*.autosave
+*.bak
+*.tmp
+
+# MATLAB generated binaries and build artifacts
+*.mex*
+*.p
+slprj/
+sldv_output/
+codegen/
+
+# MATLAB data and generated text files
+*.mat
+*.dat
+*.txt
+
+# Windows metadata
+desktop.ini
+Thumbs.db
+ehthumbs.db
+
+# macOS metadata
+.DS_Store
+._*
